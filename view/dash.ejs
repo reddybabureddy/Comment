@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Express App</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome to your community discussion board</p>
+            </div>
+            <a href="/comments/new" class="btn btn-primary">+ New Comment</a>
+        </header>
+
+        <div class="grid">
+            <div class="card grid-card" style="border-top: 3px solid var(--primary);">
+                <div>
+                    <div style="display: inline-block; background: rgba(99,102,241,0.2); color: #818cf8; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.75rem;">FEED</div>
+                    <h3>💬 Community Discussions</h3>
+                    <p>Browse all posts, leave reactions with ❤️ Likes, and engage in conversations.</p>
+                </div>
+                <a href="/comments" class="btn btn-primary" style="width: 100%;">Explore Feed →</a>
+            </div>
+
+            <div class="card grid-card" style="border-top: 3px solid var(--accent);">
+                <div>
+                    <div style="display: inline-block; background: rgba(236,72,153,0.2); color: #f472b6; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.75rem;">NEW POST</div>
+                    <h3>✨ Share Your Thoughts</h3>
+                    <p>Start a new topic or discussion thread with the rest of the community.</p>
+                </div>
+                <a href="/comments/new" class="btn btn-like" style="width: 100%; text-align: center;">+ Create Post</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
