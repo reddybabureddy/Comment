@@ -121,12 +121,6 @@ The application will start running on port **4500**. Open your browser and navig
 | `DELETE` | `/comments/:id` | Delete a specific comment |
 | `POST` | `/comments/:id/like` | Increment like count for a specific comment |
 
----
-
-## ✍️ Author
-
-**Surendra Mahla**
-- GitHub: [@surendramahla](https://github.com/surendramahla)
 
 ---
 
